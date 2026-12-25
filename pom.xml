@@ -1,0 +1,15 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>tn.tunisiadive</groupId>
+    <artifactId>tunisiadive</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>config-service</module>
+        <module>discovery-service</module>
+        <module>gateway-service</module>
+        <module>center-service</module>
+        <module>dive-service</module>
+        <module>booking-service</module>
+    </modules>
+</project>

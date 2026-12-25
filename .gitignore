@@ -1,0 +1,25 @@
+.course/
+.local/
+target/
+*.log
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.env*
+**/*-local.properties
+**/application-private.*
+**/*secret*
+**/*credentials*
+*.pem
+*.key
+*.p12
+*.jks
+*.token
+*.pdf
+
+# Documents locaux
+/*.md
+/docs/
